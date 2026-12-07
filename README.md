@@ -25,7 +25,7 @@
 
 ## Focus
 
-<img src="./assets/focus-areas.svg" alt="Focus areas: web platforms, internal systems, AI integration, and infrastructure" width="100%" />
+<!-- <img src="./assets/focus-areas.svg" alt="Focus areas: web platforms, internal systems, AI integration, and infrastructure" width="100%" /> -->
 
 ## Tech Stack
 
