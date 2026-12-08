@@ -1,4 +1,4 @@
-# <img src="./assets/profile-banner.svg" alt="Fadlil Ferdiansyah — Web and Information Systems Specialist" width="100%" />
+<img src="./assets/profile-banner.svg" alt="Fadlil Ferdiansyah — Web and Information Systems Specialist" width="100%" />
 
 <p align="center">
   <a href="https://ferxcode.my.id"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=googlechrome&logoColor=7DD3FC" alt="Portfolio" /></a>
